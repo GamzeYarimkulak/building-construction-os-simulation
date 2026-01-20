@@ -1,0 +1,17 @@
+# Compiled binaries
+building_construction
+*.o
+*.exe
+
+# Log files
+logs/*.txt
+*.log
+
+# Temporary files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+*.dSYM/
